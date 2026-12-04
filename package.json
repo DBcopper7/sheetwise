@@ -1,0 +1,17 @@
+{
+  "name": "sheetwise",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Rectangular sheet layout planning and configurable quotations for printing, signage, and fabrication jobs.",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node scripts/serve.mjs",
+    "build": "node scripts/build.mjs",
+    "test": "node --test",
+    "check": "node scripts/check.mjs"
+  }
+}
